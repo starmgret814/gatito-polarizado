@@ -402,7 +402,7 @@ function Dashboard() {
                         <span className={`max-w-[150px] truncate font-mono text-xs ${!c.fechas ? "text-muted-foreground/60 italic" : ""}`}>
                           {c.fechas
                             ? c.fechas.split("\n")[0] +
-                              (c.fechas.split("\n").length > 1 ? "..." : "")
+                            (c.fechas.split("\n").length > 1 ? "..." : "")
                             : "Cualquier fecha"}
                         </span>
                         {c.fechas && (
